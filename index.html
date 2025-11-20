@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="anh.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./js/bootstrap.bundle.min.js">
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 logo">
+                <img src="./anh/Vietnamese.png" alt="" style="max-width: 50%;height: auto;">
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+             <nav class="navbar navbar-expand-sm navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="javascript:void(0)">Menu</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">trang chủ</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">điểm</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">hàng</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">giới thiệu</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="tìm kiếm">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 dautrang">
+                <p><b>
+                    NHIỆT LIỆT CHÀO MỪNG KỈ NIỆM 43 NĂM NGÀY NHÀ GIÁO VIỆT NAM <br>(20/11/1982-20/11/2025)
+                </b></p>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-7 trai">
+                 <style>
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+</style>
+</head>
+<body>
+
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 3</div>
+  <img src="./anh/2_bb710.jpg" style="max-width: 100%;height: auto;">
+  <div class="text">Caption Text</div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 3</div>
+  <img src="./anh/582060942_1178030364430106_1590131295498725811_n_7f127.jpg" style="max-width: 100%;height: auto;">
+  <div class="text">Caption Two</div>
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">3 / 3</div>
+  <img src="./anh/2_bb710.jpg" style="max-width: 100%;height: auto;">
+  <div class="text">Caption Two</div>
+</div>
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+            </div>
+            <div class="col-sm-5 phai">
+                <img src="./anh/Screenshot 2025-11-20 142439.png" alt="" style="max-width: 100%;height: auto;">
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-6 a1">
+                <button class="btn btn-primary" style="border-radius: 15px;" >Tin Đại Học TN</button>
+                <button class="btn btn-primary" style="border-radius: 15px;" >Tin Đơn Vị</button>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-7 b">
+                <img src="./anh/582060942_1178030364430106_1590131295498725811_n_7f127.jpg" alt="" style="max-width: 100%;height: auto; margin-top: 20px; border-radius: 20px;">
+                <p style="color: black;max-width: 100%;height: auto;"><b>Giám đốc Đại học Thái Nguyên dự Lễ Công bố Nghị quyết công nhận Hiệu trưởng Trường Đại học Khoa học và Chương trình Chào</b> <br>
+                Sáng 20/11, PGS.TS. Hoàng Văn Hùng, Phó Bí thư Đảng ủy, Giám đốc Đại học Thái Nguyên dự Lễ Công bố Nghị quyết Công nhận Hiệu trưởng Trường Đại học ...</p>
+            </div>
+            <div class="col-sm-5 c">
+                <div class="container mt-4">
+    <marquee direction="up" scrollamount="2" height="300px">
+        <div class="news-item">Thư chúc mừng của Giám đốc Đại học Thái Nguyên nhân Ngày Nhà giáo Việt Nam 20/11</div>
+        <div class="news-item">Ứng dụng S-TNU: Bước tiến quan trọng trong hành trình chuyển đổi số</div>
+        <div class="news-item">Đại học Thái Nguyên triển khai kho tài nguyên giáo dục mở</div>
+        <div class="news-item">8 điển hình tiên tiến được biểu dương tại sự kiện 20/11</div>
+        <div class="news-item">Cuộc thi Báo tường Tri ân – Lan tỏa tinh thần tôn sư trọng đạo</div>
+        <div class="news-item">Chương trình chào mừng Ngày Nhà giáo Việt Nam 20/11</div>
+    </marquee>
+</div>
+
+            </div>
+        </div>
+    </div>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-12 tin">
+                    <h4 style="max-width: 100%;height:auto;color: blue;"><b>Tin hoạt động</b></h4>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-7 d">
+                    <div class="row">
+                        <div class="col-sm-6 d1">
+                            <img src="./anh/z7212813374464_5e587131f1a7d94b9e5e9f97e2ff01d8_000cc.jpg" alt="" style="max-width: 100%;height: auto;">
+                            <p style="max-width: 100%;height: auto; color: black;"><b>Công đoàn Đại học Thái Nguyên chỉ đạo thành công Đại hội Công đoàn Phân hiệu ĐHTN tại Hà <br></b>
+                            Ngày 10/11/2025, Công đoàn Đại học Thái Nguyên đã dự và chỉ đạo Đại hội Công đoàn Phân hiệu ĐHTN tại Hà Giang lần thứ I, nhiệm kỳ 2025–2030. Đại hội diễn ra trong không khí</p>
+                        </div>
+                         <div class="col-sm-6 d2">
+                            <img src="./anh/z7212821460310_b733d7f0fbe8f06a4ce4e37391d0b3d7_cf874.jpg" alt="" style="max-width: 100%;height: auto;">
+                             <p style="max-width: 100%;height: auto; color: black;"><b>Khối thi đua số 1 trực thuộc Công đoàn Giáo dục Việt Nam chung tay hỗ trợ học sinh Trường<br></b>
+                           Chiều ngày 09/11/2025, trong khuôn khổ chương trình hoạt động của Khối thi đua số 1 trực thuộc Công đoàn Giáo dục Việt Nam, Công đoàn Đại học Thái Nguyên (ĐHTN) – đơn vị</p>
+                         </div>
+                    </div>
+                </div>
+                <div class="col-sm-5 e">
+                     <div class="container mt-4">
+                         <h4 style="color: blue; position: relative; top:-50px; max-width: 100%;height: auto;"><b>Thông Báo</b></h4>
+    <marquee direction="up" scrollamount="2" height="300px">
+        <div class="news-item">Công đoàn Đại học Thái Nguyên chỉ đạo thành công Đại hội Công đoàn Phân hiệu ĐHTN tại Hà</div>
+        <div class="news-item">Khối thi đua số 1 trực thuộc Công đoàn Giáo dục Việt Nam chung tay hỗ trợ học sinh Trường</div>
+        <div class="news-item">Sôi nổi hoạt động chào mừng kỷ niệm 43 năm Ngày Nhà giáo Việt Nam (20/11/1982 -20-11-2025)</div>
+        <div class="news-item">8 điển hình tiên tiến được biểu dương tại sự kiện 20/11</div>
+        <div class="news-item">Cuộc thi Báo tường Tri ân – Lan tỏa tinh thần tôn sư trọng đạo</div>
+        <div class="news-item">Chương trình chào mừng Ngày Nhà giáo Việt Nam 20/11</div>
+    </marquee>
+</div>
+                </div>
+            </div>
+        </div>
+       
+</body>
+</html>

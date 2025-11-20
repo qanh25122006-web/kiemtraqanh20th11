@@ -1,0 +1,117 @@
+.logo
+{
+    height:auto;
+    background-color:white;
+}
+.logo img
+{
+    max-width: 50%;
+    height: auto;
+}
+.menu
+{
+    height: auto;
+    background-color: rgb(32, 41, 229);
+}
+a
+{
+     text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    border: double 1px rgb(232, 232, 243);
+    border-radius: 8px;
+}
+a:hover
+{
+    background-color: blue;
+    color: white;
+}
+.dautrang
+{
+    height: auto;
+    background-color: brown;
+}
+p
+{
+    text-align: center;
+    color: aliceblue;
+    font-variant:small-caps;
+}
+.trai
+{
+    height: auto;
+    background-color: rgb(254, 254, 254);
+}
+.phai
+{
+    height: auto;
+    background-color: rgb(252, 252, 253);
+}
+.phai img
+{
+    max-width: 100%;
+    height: auto;
+}
+.a1
+{
+    height: auto;
+    background-color: rgb(251, 252, 252);
+}
+.b
+{
+    height: auto;
+    background-color: rgb(252, 252, 253);
+}
+.b img
+{
+    max-width: 100%;
+    height: auto;
+}
+.b p
+{
+    max-width: 100%;
+    height: auto;
+}
+.c
+{
+    height: auto;
+    background-color: rgb(252, 253, 253);
+}
+.news-item {
+    padding: 10px 0;
+    font-size: 17px;
+    border-bottom: 1px solid #ddd;
+    border-radius: 10px;
+}
+.d
+{
+    height: 600px;
+    background-color: rgb(251, 252, 252);
+}
+.e
+{
+     height: 500px;
+    background-color:white;
+}
+.d1
+{
+    height: auto;
+    background-color: white;
+}
+.d1 img
+{
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+.d2
+{
+    height:auto;
+    background-color: white;
+}
+.d2 img
+{
+     max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
